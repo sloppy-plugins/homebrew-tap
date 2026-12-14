@@ -50,5 +50,5 @@ This verifies the actual downloaded bytes and generates `Casks/sloppy-cli.rb` an
 mirror files for separate manual GitHub commits. The update command never makes
 Git commits or pushes.
 
-See [release maintenance](RELEASING.md) and Homebrew's
+See the [cask updater](scripts/update-cask.py) and Homebrew's
 [Cask Cookbook](https://docs.brew.sh/Cask-Cookbook).
